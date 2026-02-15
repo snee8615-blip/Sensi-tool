@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Sensi Tool</title>
+
+<style>
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+.container{
+max-width:420px;
+margin:auto;
+padding:20px;
+}
+
+select,button{
+width:90%;
+padding:12px;
+margin:10px;
+font-size:16px;
+border-radius:8px;
+}
+
+button{
+background:orange;
+border:none;
+font-weight:bold;
+}
+
+.result{
+background:#1c1c1c;
+padding:15px;
+margin-top:15px;
+border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🎮 HELLO GAMER</h2>
+
+<h3>Select RAM</h3>
+
+<select id="ram">
+<option value="180">4GB</option>
+<option value="165">6GB</option>
+<option value="150">8GB</option>
+<option value="140">12GB</option>
+<option value="175">4+4GB</option>
+<option value="160">6+6GB</option>
+<option value="145">8+8GB</option>
+<option value="170">4+2GB</option>
+<option value="155">6+2GB</option>
+<option value="150">6+4GB</option>
+<option value="140">8+2GB</option>
+<option value="135">8+4GB</option>
+<option value="130">8+6GB</option>
+<option value="125">12GB+</option>
+</select>
+
+<h3>Select Phone</h3>
+
+<select>
+<option>Samsung</option>
+<option>Redmi</option>
+<option>Realme</option>
+<option>iPhone</option>
+<option>OnePlus</option>
+<option>Other</option>
+</select>
+
+<button onclick="basic()">GET AI SENSI</button>
+
+<div class="result" id="basicResult"></div>
+
+<button onclick="advanced()">ADVANCED SENSI</button>
+
+<div class="result" id="advResult"></div>
+
+</div>
+
+<script>
+
+function basic(){
+let base=parseInt(document.getElementById("ram").value);
+
+basicResult.innerHTML=`
+<h3>🔥 IST AI SENSI</h3>
+General: ${base+5}<br>
+Red Dot: ${base}<br>
+2x: ${base-12}<br>
+4x: ${base-25}<br>
+Sniper: ${base-45}<br>
+Free Look: ${base+8}
+`;
+}
+
+function advanced(){
+let base=parseInt(document.getElementById("ram").value);
+
+advResult.innerHTML=`
+<h3>⚡ ADVANCED SENSI</h3>
+
+M1887 • Woodpecker • Desert Eagle<br><br>
+
+General: ${base+8}<br>
+Red Dot: ${base+5}<br>
+2x: ${base-5}<br>
+4x: ${base-20}<br>
+Sniper: ${base-35}<br>
+Free Look: ${base+10}
+`;
+}
+
+</script>
+
+</body>
+</html>
